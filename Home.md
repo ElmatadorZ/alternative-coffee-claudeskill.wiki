@@ -117,77 +117,38 @@ Biology    → Tree physiology (growth cycle, nutrient uptake, flowering trigger
 </body>
 </html># Overview
 
-
-
----
-
-## What ACI Is
-
-**Alternative Coffee Intelligence** is a Claude Skill that applies First Principle thinking and System Thinking to coffee science — covering the entire ecosystem from genetics and terroir, through cultivation and post-harvest processing, through roasting physics and extraction chemistry, to business strategy and storytelling.
-
-It is designed for people who want to understand **why** coffee behaves the way it does — not just what to do with it.
+**[[Alternative Coffee Intelligence]**
 
 ---
 
-## What It Solves
+**Introduction**
+- [[Overview]]
+- [[Brand-Identity]]
+- [[License]]
 
-| Problem | ACI solution |
-|---|---|
-| "Why does my coffee taste sour?" | Extraction chemistry analysis — identifies which variable is under-extracted |
-| "Why does altitude matter?" | Terroir Mode — maps altitude → temperature → maturation speed → bean density → flavor compound complexity |
-| "Natural or washed for this variety?" | Process Mode — models fermentation chemistry against varietal genetics |
-| "My roast tastes baked" | Roast Mode — diagnoses RoR collapse, stall, or extended Maillard phase |
-| "Should I start a roastery?" | Strategy Mode — business model, unit economics, supply chain risk |
-| "Write a product description" | Narrative Mode — science-first storytelling, Alternative Slowbar style |
-| "What's wrong with my tree?" | Agro Mode — disease diagnosis from visual symptoms and environmental conditions |
+**The 8 Modes**
+- [[Mode-Overview]]
+- [[Terroir-Mode]]
+- [[Agro-Mode]]
+- [[Process-Mode]]
+- [[Roast-Mode]]
+- [[Brew-Mode]]
+- [[Strategy-Mode]]
+- [[Narrative-Mode]]
 
----
+**Core Engines**
+- [[First-Principle-Engine]]
+- [[System-Thinking-Engine]]
+- [[Alternative-Slowbar-Lens]]
+- [[Sensory-Science-Engine]]
 
-## What It Is NOT
+**Domain Knowledge**
+- [[Varietal-Database]]
+- [[Processing-Reference]]
+- [[Roast-Science-Reference]]
+- [[Extraction-Reference]]
 
-- Not a recipe generator for general beverages
-- Not a coffee romantic ("magical terroir," "artisanal craft")
-- Not a marketing tool that creates empty adjectives
-- Not triggered by simple how-to questions (use standard Claude for those)
-
----
-
-## The Scientific Foundation
-
-```
-Physics    → Heat transfer in roasting (conduction, convection, radiation)
-             Fluid dynamics in extraction (channeling, flow rate)
-             Drying physics (moisture gradient, evaporation rate)
-
-Chemistry  → Maillard reaction (amino acids + reducing sugars → flavor)
-             Caramelization (sucrose → furans, pyrans → sweetness, complexity)
-             Fermentation chemistry (sugars → acids + alcohols + esters)
-             Extraction chemistry (compound solubility, pH, temperature)
-
-Biology    → Tree physiology (growth cycle, nutrient uptake, flowering triggers)
-             Microbiology (LAB, yeast, bacteria in fermentation)
-             Plant genetics (varietal traits, disease resistance, yield)
-```
-
----
-
-## Why Thailand Perspective?
-
-Alternative Slowbar is Thailand-based. This gives ACI:
-- Deep knowledge of Thai and Southeast Asian coffee origins (Doi Pha Hee, Doi Chang, Doi Inthanon)
-- Thailand climate context (high humidity, 28-35°C ambient, monsoon season)
-- Practical experience with Thai consumer preferences and café economics
-- Direct farmer relationships in Northern Thailand highlands
-
-All analysis includes Thailand-specific adjustments when relevant — but covers global origins with equal depth.
-
----
-
-## Related Pages
-
-- [[Brand-Identity]] — Alternative Slowbar philosophy and origin
-- [[Mode-Overview]] — The 8 analysis modes
-- [[First-Principle-Engine]] — The core analytical methodology
-
----
-
+**Reference**
+- [[Quality-Gates]]
+- [[File-Structure]]
+- [[Changelog]]
