@@ -35,18 +35,6 @@ Wet-Hulled | Partial dry → hull at high moisture → finish dry | Heavy body, 
 
 ---
 
-## The 5 Processing Methods
-
-| Method | Process | Flavor impact |
-|---|---|---|
-| **Washed** | Depulp → ferment → wash → dry | Clean, bright, origin clarity, high acidity |
-| **Natural** | Whole cherry → sun dry → mill | Heavy body, fruit-forward, winey, fermented notes |
-| **Honey** | Depulp → dry with mucilage intact → mill | Balance: clean + fruit, syrupy body |
-| **Anaerobic** | Sealed fermentation vessel → controlled variables → dry | Intense fruit, wine-like, high complexity (high risk) |
-| **Wet-Hulled** | Partial dry → hull at high moisture → finish dry | Heavy body, earthy, low acidity — Indonesian character |
-
----
-
 ## Fermentation Science
 
 ```
