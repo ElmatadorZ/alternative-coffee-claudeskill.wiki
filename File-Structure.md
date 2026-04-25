@@ -90,33 +90,6 @@ WATER.md | Water chemistry deep-dive, mineralization recipes | Planned v1.1
 
 ---
 
-Complete directory map of the Alternative Coffee Intelligence repository.
-
----
-
-## Repository Overview
-
-```
-alternative-coffee-intelligence/
-├── SKILL.md                          # Main skill file (661 lines) — 8 modes + 4 engines
-├── README.md                         # Repository overview, usage guide
-├── Changelog.md                      # Version history and roadmap
-├── Contributing.md                   # Contribution guidelines
-├── GitHub_Deployment_Guide.md        # How to deploy to Claude.ai
-├── BUG_FIX_REPORT.md                 # Bug tracking and fixes
-├── alternative_coffee_deployment.md  # Deployment configuration
-│
-├── VARIETALS.md                      # Genetic intelligence — 20+ varieties
-│   Contains: Species overview, individual variety profiles, selection matrix,
-│   flavor chemistry per genetics, roasting adjustments
-│
-└── PROCESSING.md                     # Post-harvest processing intelligence
-    Contains: 5 processing methods, fermentation microbiology, drying physics,
-    defect identification, processing selection guide
-```
-
----
-
 ## File Descriptions
 
 ### `SKILL.md` — The Core Intelligence System
