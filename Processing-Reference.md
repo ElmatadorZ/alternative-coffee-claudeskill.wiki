@@ -302,4 +302,4 @@ Markets: Espresso blenders wanting heavy body, low acid
 
 ---
 
-[[← Back to Home](https://claude.ai/chat/Home)](Home)
+[[← Back to Home](https://github.com/ElmatadorZ/alternative-coffee-claudeskill/wiki)](Home)
