@@ -9,31 +9,6 @@
 <p>ACI maps flavor outcomes to their chemical sources. This allows prediction from upstream variables (altitude, processing, roast level) rather than cupping-backward attribution.</p>
 <h3>Acidity Types — Source and Perception</h3>
 
-Acid | Chemical origin | Sensory character | Upstream driver
--- | -- | -- | --
-Citric acid | Citrus fruits, natural fruit acid | Bright, citrus, clean | High-altitude terroir, washed processing
-Malic acid | Apple fruit acid, photosynthesis | Green apple, tart | High altitude, unripe notes at lower levels
-Lactic acid | LAB fermentation | Creamy, round, yogurt | Washed fermentation (LAB-dominant)
-Acetic acid | Acetic acid bacteria | Vinegar, sharp | Over-fermentation defect (aerobic fermentation)
-Phosphoric acid | Cellular metabolism | Clean brightness, elevates other acids | High-altitude, volcanic soil minerality
-Quinic acid | Chlorogenic acid degradation | Dry, astringent | Dark roast degradation product
-
-
-<hr>
-<h2>Related Pages</h2>
-<ul>
-<li>[[Terroir-Mode]] — How genetics and terroir generate the flavor precursors</li>
-<li>[[Process-Mode]] — How fermentation chemistry transforms flavor precursors</li>
-<li>[[Roast-Mode]] — How heat transforms and fixes flavor compounds</li>
-<li>[[Brew-Mode]] — How extraction selects which compounds reach the cup</li>
-</ul>
-<hr>
-<p><a href="https://claude.ai/chat/Home">← Back to Home</a></p></body></html><!--EndFragment-->
-</body>
-</html># Sensory Science Engine
-
-[[← Back to Home](https://github.com/ElmatadorZ/alternative-coffee-claudeskill/wiki)](Home)
-
 ---
 
 **Purpose:** Predict flavor outcomes from upstream variables. Connect farm-level and roast-level decisions to cup-level sensory experience — using chemistry, not tasting note poetry.
