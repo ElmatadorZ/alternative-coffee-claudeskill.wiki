@@ -15,10 +15,6 @@
 
 ---
 
-## Flavor Compounds by Origin
-
-ACI maps flavor outcomes to their chemical sources. This allows prediction from upstream variables (altitude, processing, roast level) rather than cupping-backward attribution.
-
 ### Acidity Types — Source and Perception
 
 | Acid | Chemical origin | Sensory character | Upstream driver |
