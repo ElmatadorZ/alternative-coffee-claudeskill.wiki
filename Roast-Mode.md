@@ -86,21 +86,6 @@ RoR at FC | ~8-10°C/min | Trending down smoothly
 
 ---
 
-## Key Profile Parameters
-
-| Parameter | Specialty light target | Notes |
-|---|---|---|
-| Charge temp | 200-230°C (drum dependent) | Higher for dense/high-moisture beans |
-| Turning point | ~75-90°C (lowest BT) | 30-60 seconds after charge |
-| Yellow point | ~155-160°C | End of drying stage |
-| First crack | ~196-205°C | Density and moisture dependent |
-| Drop temp | 205-215°C (light) | After first crack settles |
-| DTR | 15-25% | Development time / Total roast time |
-| Total roast time | 9-12 min (specialty) | Longer = more extraction potential |
-| RoR at FC | ~8-10°C/min | Trending down smoothly |
-
----
-
 ## Defect Diagnosis
 
 | Defect | Sensory | Root cause | Fix |
