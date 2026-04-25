@@ -68,7 +68,6 @@ Shade tree selection criteria:
 <li>[[Mode-Overview]] — All modes</li>
 </ul>
 <hr>
-<p><a href="https://claude.ai/chat/Home">← Back to Home</a></p></body></html><!--EndFragment-->
 </body>
 </html># Agro Mode
 
